@@ -1,0 +1,44 @@
+name: Update publications and deploy
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 5 * * 0" # Sundays, 08:00 in Kuwait
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Update publications
+        id: update
+        continue-on-error: true # a failed download must not block the site
+        run: python3 update_publications.py
+      - name: Save changes
+        run: |
+          if ! git diff --quiet -- site/index.html; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Update publications" -- site/index.html
+            git push
+          fi
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v5

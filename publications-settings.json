@@ -1,0 +1,25 @@
+{
+  "must_include_author": "Noura Aljeri",
+  "openalex_authors": {
+    "Noura Aljeri": "A5001627457",
+    "Ahmed Jlidi": "A5143534711",
+    "Abeer Alsafraan": "A5169393771"
+  },
+  "from_date": "2026-06-01",
+  "venue_names": {
+    "PIMRC": "IEEE PIMRC",
+    "MobiWac": "ACM MobiWac",
+    "DS-RT": "IEEE/ACM DS-RT",
+    "GLOBECOM": "IEEE GLOBECOM",
+    "MSWiM": "MSWiM"
+  },
+  "hide_dois": [],
+  "add_until_indexed": [
+    {
+      "title": "Q8Drone: A benchmark dataset for tiny object detection in aerial traffic scenes",
+      "authors": "N. Aljeri, A. Jlidi, A. Alsafraan",
+      "venue": "IEEE GLOBECOM 2026",
+      "date": "2026-12"
+    }
+  ]
+}
