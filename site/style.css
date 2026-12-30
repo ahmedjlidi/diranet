@@ -35,7 +35,7 @@ h3{font-size:22px;line-height:1.25;font-weight:600;margin:0 0 10px}
 .person{background:#124256;border-radius:12px;padding:30px 24px;text-align:center}
 .person img,.person i{display:grid;place-items:center;width:120px;height:120px;border-radius:50%;margin:0 auto 20px;object-fit:cover;font-style:normal;font-weight:600;font-size:36px;background:#0a2a3a;color:var(--teal)}
 #people h2{margin-bottom:32px}.lead-person{display:flex;gap:32px;text-align:left}.lead-person img{flex:none;margin:0}.person h4{font-size:15px;font-weight:600;color:var(--teal);margin:20px 0 4px}
-.person h3{margin:0 0 4px}.person p{margin:0;color:var(--soft)}
+.person h3{margin:0 0 4px}.person p{margin:0;color:var(--soft)}.person a{color:#fff;text-underline-offset:3px}.person a:hover{color:var(--teal)}
 .news{margin-top:32px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 48px}.news p{margin:0;color:#35505d}.news time{display:block;font-weight:600;color:#0b6f78;margin-bottom:8px}
 footer{background:#051420;color:var(--soft);padding:34px clamp(20px,6vw,88px);font-size:15px}footer .in{display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-between}
 @media(max-width:860px){.areas,.news,.team{grid-template-columns:minmax(0,1fr)}.areas svg{max-width:460px}.pub{grid-template-columns:minmax(0,1fr)}}
